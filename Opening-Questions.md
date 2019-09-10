@@ -12,10 +12,6 @@
 ## Team Lead
 - Ben? (Rotation?)
 
-
-
-## Preferences for project
-
 ## Communication agreements
 - Reachable on with 24 hours (just a quick quick update)
 
