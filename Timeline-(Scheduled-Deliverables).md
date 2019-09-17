@@ -1,3 +1,3 @@
 ## Scheduled Deliverables
 
-![Scheduled Deliverables](https://i.imgur.com/5JBXMBq.png)
+![Scheduled Deliverables](https://i.imgur.com/YGiRzfY.png)
