@@ -43,8 +43,8 @@
   - Keep track of progress
   - "The content of the course may be be in video, audio, pdf, online quiz, exam, etc..."
 
-Questions:
-"In future versions a Student User should be able to define more custom subject for which the tool will create content. Academic institutions may license this product and deliver their content."
+## Questions:
+"In future versions a Student User should be able to define more custom subject for which the tool will create content. Academic institutions may license this product and deliver their content." (What does that mean?)
 
 ### General Requirements from PDF
 
