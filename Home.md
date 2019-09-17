@@ -1,4 +1,4 @@
-## Welcome to the Fundamentals Team9 wiki!
+## Welcome to the Fundamentals Team #9 wiki!
 
 ### ☎️ Contact Information
 Ben Mitchinson: (630)-740-4172<br/>
