@@ -10,6 +10,13 @@
   - Tool must ensure privacy of users and security of data.
 - Must offer email notifications
 
+## Deliverables:
+- All documents must be delivered using ICON drop box.
+- Teams must develop the Screens and demo the screenflow before developing the full software
+- Teams need to submit an iteration plan identifying the functions to be delivered  
+
+## Specifics on functionality
+
 - Users who utilize this service can be one of the following "categories" (roles). Each role must be "configurable". (What does a configurable role look like? Does that just mean roles and their assignments must be able to be managed by the administrator?)
   - Student User
     - Register for lessons, attend courses (what does that mean?), download material, take tests "of many kinds" (many kinds?), make submissions, view grades.
@@ -43,5 +50,6 @@ Questions:
 
 ![General Requirements Image](https://i.imgur.com/042irzH.png)
 
+### Nonfunctional Requirements from PDF
 
-
+![Nonfunctional Requirements](https://i.imgur.com/NovY8UR.png)
