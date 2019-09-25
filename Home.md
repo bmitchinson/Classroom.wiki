@@ -14,3 +14,4 @@
 ## Class Documentation
 - ### 📚 [Project Overview / Requirements](https://github.com/bmitchinson/CS5800-Team9/wiki/Project-Overview---Requirements)
 - ### 📅 [Scheduled Deliverables (From PDF)](https://github.com/bmitchinson/CS5800-Team9/wiki/Timeline-(Scheduled-Deliverables))
+- ### ["Use Case Template" <- what?](https://github.com/bmitchinson/CS5800-Team9/wiki/Use-Case-Template)
