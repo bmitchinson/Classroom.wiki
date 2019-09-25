@@ -1,7 +1,7 @@
 [DRAFT]<br/>
 Below is how our team has agreed to document each feature within the three areas of our project: (Frontend, Backend, DevOps).
 
-We will complete an overall description page for each of the three areas of our project.
+We have an overall description page for each of the three areas of our project.
 
 # [Frontend / Backend / Devops]
 ### [How does this part of the project impact the user?]
@@ -19,4 +19,4 @@ Additionally, we envision each specific feature to have it's own wiki page. We w
 ### How does this feature work? [Technical Description]
 [ Answer ]
 
-- [ ] We as a team agree that each entry in our wiki will follow the above format.
+- [x] We as a team agree that each entry in our wiki will follow the above format.
