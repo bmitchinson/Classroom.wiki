@@ -36,3 +36,6 @@ This tutorial will show you how to install the dotnet sdk onto your machine, and
 `{`<br/>
     `app.UseDeveloperExceptionPage();`<br/>
 `}`<br/>
+* The proceeding code does two things:
+1. It checks the environment that the application is running in (in our case when using `dotnet run` on the command line or running from editor development) and
+2. It added some **Middleware** that inspects the request as it comes in and behaves accordingly. In the case of the method UseDeveloperExceptionPages it simply means that if a request results in an HTTP status code of 500 (internal server  error)  some useful information will be displayed to the developer that can be used to diagnose the error. **This only occurs in devlopment by default since it exposes security vulnerabilites**
