@@ -21,4 +21,5 @@ This tutorial will show you how to install the dotnet sdk onto your machine, and
 * Now that our SDK and our code editor has been installed it is time to go ahead and create the root of our application. Open up a terminal window and navigate to a new empty directory somewhere on your computer. I will call mine _tutorial_. Enter the following commands into the terminal to create the project directory and scaffold a new empty ASP.Net Core Web API:
 1. `mkdir tutorial`
 2. `cd tutorial`
-3. `dotnet new empty`
+3. `dotnet new webapi`
+4. `code` (If using vs code, this will open the current folder in vs code)
