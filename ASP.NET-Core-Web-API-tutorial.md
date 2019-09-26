@@ -24,3 +24,15 @@ This tutorial will show you how to install the dotnet sdk onto your machine, and
 3. `dotnet new webapi`
 4. `code` (If using vs code, this will open the current folder in vs code)
 * Now that we have scaffolded the application, do a quick check to ensure everything is running on your system by running the application (F5 in vs code or the run arrow at the top of the page in Visual Studio). The application should start up and open a browser window for you. After the browser window has been opened on localhost, go ahead and navigate to the following URL: https://localhost:{PORT}/api/values . After navigating to this URL (while the application is running,) you should see a JSON returned with some values. Go ahead and exit the application once you have conducted this test. **Note that the port is some random value assigned by the .Net runtime (usually 5001)**
+# The components of a ASP.Net Core web API
+## Program.cs
+* Program.cs is the entry point of the application, we wont delve too much into this part of the application so it is enough just to know that this is the main method of the application that is responsible for setting up the host and becoming ready to receive requests. Any development changes we make to this portion of the project will be quite minimal, and for the most part will have to do with configurations and extension methods that we would like to run at runtime, (such as seeding a database for example).
+## Startup.cs
+* Startup.cs contains two methods that are integral to ASP.Net Core applications, Configure Services and Configure.
+### Configure Services
+* Configure Services allows us to add services to the application for a variety of purposes. I know that sounds very vague, but that is because ConfigureServices can be used to accomplish quite a few goals. We can "Register" services that we create or we can register services that are part of the ASP.Net Core library. For example the first service that is registered automatically is MVC, which handles the logic for an MVC architecture (more on that later.) We can also add services such as authentication, Entity Framework Core (for db access), and others.
+* Configure allows us to configure how the http request pipeline is handled based upon the configuration that is used. In the example application we see the following code: 
+`            if (env.IsDevelopment())`
+            `{`
+                `app.UseDeveloperExceptionPage();`
+            `}`
