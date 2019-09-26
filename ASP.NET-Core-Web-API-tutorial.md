@@ -23,3 +23,4 @@ This tutorial will show you how to install the dotnet sdk onto your machine, and
 2. `cd tutorial`
 3. `dotnet new webapi`
 4. `code` (If using vs code, this will open the current folder in vs code)
+* Now that we have scaffolded the application, do a quick check to ensure everything is running on your system by running the application (F5 in vs code or the run arrow at the top of the page in Visual Studio). The application should start up and open a browser window for you. After the browser window has been opened on localhost, go ahead and navigate to the following URL: https://localhost:<PORT>/api/values . After navigating to this URL (while the application is running,) you should see a JSON returned with some values. Go ahead and exit the application once you have conducted this test.
