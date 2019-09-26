@@ -7,7 +7,7 @@
 - ### [DevOps Overview](https://github.com/bmitchinson/CS5800-Team9/wiki/DevOps-Overview)
 
 ## Technology
-- ### [Our Stack]()
+- ### [Our Stack](https://github.com/bmitchinson/CS5800-Team9/wiki/Tech-Stack)
 
 ## Features
 
