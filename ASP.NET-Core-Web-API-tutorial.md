@@ -1,5 +1,8 @@
 # Introduction
-This tutorial will show you how to install the dotnet sdk onto your machine, and build a simple ASP.NET Core web API. The code for the tutorial project will be made available in a project repo.
+This tutorial will show you how to install the dotnet sdk onto your machine, and build a simple ASP.NET Core web API. The code for the tutorial project will be made available in a project repo. First some background on terminology since Microsoft chose quite a confusing naming scheme for their frameworks
+1. .Net Core is the cross platform version of the .NET framework, which is the only version Microsoft will be supporting in the future.
+2. .Net and .Net Core are general framework that are not necessarily geared towards web development or the web in general. They contain a myriad of useful libraries for accomplishing common programming tasks
+3. ASP.Net core is the web application framework that we will be using in this tutorial and in the backend of the project. There are two flavors of ASP.Net Core: ASP.Net Core MVC, and ASP.Net Core Web API. ASP.Net Core MVC is a framework for creating server side applications with the razor html templating engine, which blends C# and html code seamlessly. ASP.Net Core Web API allows us to create a RESTful service for usage with a front end framework such as React, which is the approach we will be taking.
 # First Steps
 ## Installation of .NET Core SDK
 * Install the **.NET Core SDK** from the following link: https://dotnet.microsoft.com/download, (Note that in this example I am using .Net Core version 2.2.3, so there is not garuntee that it will work with the latest dotnet 3.0 sdk)
