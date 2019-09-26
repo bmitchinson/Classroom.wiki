@@ -10,8 +10,6 @@ This tutorial will show you how to install the dotnet sdk onto your machine, and
 Usage: dotnet [options]
 Usage: dotnet [path-to-application]
 
-***
-
 Options:
   -h|--help         Display help.
   --info            Display .NET Core information.
@@ -20,4 +18,3 @@ Options:
 
 path-to-application:
   The path to an application .dll file to execute.`
-***
