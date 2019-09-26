@@ -24,7 +24,7 @@ This tutorial will show you how to install the dotnet sdk onto your machine, and
 3. `dotnet new webapi`
 4. `code` (If using vs code, this will open the current folder in vs code)
 * Now that we have scaffolded the application, do a quick check to ensure everything is running on your system by running the application (F5 in vs code or the run arrow at the top of the page in Visual Studio). The application should start up and open a browser window for you. After the browser window has been opened on localhost, go ahead and navigate to the following URL: https://localhost:{PORT}/api/values . After navigating to this URL (while the application is running,) you should see a JSON returned with some values. Go ahead and exit the application once you have conducted this test. **Note that the port is some random value assigned by the .Net runtime (usually 5001)**
-# The components of a ASP.Net Core web API
+# The components of an ASP.Net Core web API
 ## Program.cs
 * Program.cs is the entry point of the application, we wont delve too much into this part of the application so it is enough just to know that this is the main method of the application that is responsible for setting up the host and becoming ready to receive requests. Any development changes we make to this portion of the project will be quite minimal, and for the most part will have to do with configurations and extension methods that we would like to run at runtime, (such as seeding a database for example).
 ## Startup.cs
@@ -40,3 +40,19 @@ This tutorial will show you how to install the dotnet sdk onto your machine, and
 The preceeding code does two things:
 1. It checks the environment that the application is running in (in our case when using `dotnet run` on the command line or running from editor development) and
 2. It added some **Middleware** that inspects the request as it comes in and behaves accordingly. In the case of the method UseDeveloperExceptionPages it simply means that if a request results in an HTTP status code of 500 (internal server  error)  some useful information will be displayed to the developer that can be used to diagnose the error. **This only occurs in devlopment by default since it exposes security vulnerabilites**
+## Controllers
+* Controllers are an integral component of ASP.Net Core Web APIs and ASP.Net Core MVC applications, these methods represent the http endpoints that we will create during the development of our application. Open the controllers folder and examine the default controller class _ValuesController.cs_.
+* Examine the comments above each controller action and start the application again. Mess around with the application and get a intuitive feel for how each controller action behaves. ex) Try accessing https://localhost:{PORT}/api/values/5 and see what happens. Try to understand how each of the controller actions works from a users perspective who is trying to call this API.
+* Now create a new class in the Controllers directory called _HelloController.cs_. Enter the following code to get started: <br/>
+
+`using Microsoft.AspNetCore.Mvc;`<br/>
+<br/>
+`namespace tutorial.HelloController`<br/>
+`{`<br/>
+    `[Route("api/[controller]")]`<br/>
+    `[ApiController]`<br/>
+    `public class HelloController : ControllerBase`<br/>
+    `{`<br/>
+        <br/>
+    `}`<br/>
+`}`<br/>
