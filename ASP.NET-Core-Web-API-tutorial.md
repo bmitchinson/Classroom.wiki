@@ -31,8 +31,8 @@ This tutorial will show you how to install the dotnet sdk onto your machine, and
 * Startup.cs contains two methods that are integral to ASP.Net Core applications, Configure Services and Configure.
 ### Configure Services
 * Configure Services allows us to add services to the application for a variety of purposes. I know that sounds very vague, but that is because ConfigureServices can be used to accomplish quite a few goals. We can "Register" services that we create or we can register services that are part of the ASP.Net Core library. For example the first service that is registered automatically is MVC, which handles the logic for an MVC architecture (more on that later.) We can also add services such as authentication, Entity Framework Core (for db access), and others.
-* Configure allows us to configure how the http request pipeline is handled based upon the configuration that is used. In the example application we see the following code: 
+* Configure allows us to configure how the http request pipeline is handled based upon the configuration that is used. In the example application we see the following code: <br/>
 `if (env.IsDevelopment())`<br/>
-`{`
-    `app.UseDeveloperExceptionPage();`
-`}`
+`{`<br/>
+    `app.UseDeveloperExceptionPage();`<br/>
+`}`<br/>
