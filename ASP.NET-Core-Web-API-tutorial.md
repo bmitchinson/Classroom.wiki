@@ -17,3 +17,8 @@ This tutorial will show you how to install the dotnet sdk onto your machine, and
 ### Visual Studio
 * Download: https://visualstudio.microsoft.com/
 * After downloading the community edition ensure that you have selected the Web development package that includes the C# compiler and ASP.Net Core libraries. After that you will have everything you need to begin development.
+## Initializing the Application
+* Now that our SDK and our code editor has been installed it is time to go ahead and create the root of our application. Open up a terminal window and navigate to a new empty directory somewhere on your computer. I will call mine _tutorial_
+1. `mkdir tutorial`
+2. `cd tutorial`
+3. `dotnet new empty`
