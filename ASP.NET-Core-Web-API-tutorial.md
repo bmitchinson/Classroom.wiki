@@ -53,5 +53,5 @@ The preceeding code does two things:
     `public class HelloController : ControllerBase` <br/>
     `{` <br/>
         
-    `}` <br/>
+    `}`
 `}` <br/>
