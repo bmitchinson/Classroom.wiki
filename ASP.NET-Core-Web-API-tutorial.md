@@ -51,7 +51,15 @@ The preceeding code does two things:
     `[Route("api/[controller]")]` <br/>
     `[ApiController]` <br/>
     `public class HelloController : ControllerBase` <br/>
-    `{` <br/>
-        
-    `}`
+    `{}` <br/>
 `}` <br/>
+* In the preceeding code we have simply made an api controller that does nothing. Notice the attribute `[Route("api/[controller])]` and [ApiController] before the class declaration. Here we are simply telling ASP.Net Core how to construct the routing schema for this particular controller. In our case our routing schema will be the follows: **{base URI}/api/hello/{Controller Action}/{Optional  params}**.
+* Next we will add a very simple method as follows: <br/>
+`        [HttpGet]` <br/>
+        `public ActionResult<string> Get()` <br/>
+        `{` <br/>
+            `return "Hello from ASP.Net Core";` <br/>
+        `}` <br/>
+* Now save your file, and start the application. Navigate to **https://localhost:{PORT}/api/hello** and you should see the return value for the method we just defined.
+# Conclusion
+* This concludes how to setup the .NET Core SDK and an extremely basic ASP.Net Core Web API application. At a future date I will post a tutorial on more in depth features such as the MVC architecture in ASP.Net Core, model binding, database access using entity framework core, and other important features.
