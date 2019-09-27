@@ -45,15 +45,15 @@ The preceeding code does two things:
 * Examine the comments above each controller action and start the application again. Mess around with the application and get a intuitive feel for how each controller action behaves. ex) Try accessing https://localhost:{PORT}/api/values/5 and see what happens. Try to understand how each of the controller actions works from a users perspective who is trying to call this API.
 * Now create a new class in the Controllers directory called _HelloController.cs_. Enter the following code to get started: </br>
 </br>
-`using Microsoft.AspNetCore.Mvc;`</br>
-</br>
-`namespace tutorial.HelloController`</br>
-`{`</br>
-    `[Route("api/[controller]")]`</br>
-    `[ApiController]`</br>
-    `public class HelloController : ControllerBase`</br>
-    `{`</br>
-        
-    `}`</br>
-`}`</br>
+`using Microsoft.AspNetCore.Mvc;` </br>
+
+`namespace tutorial.HelloController` </br>
+`{` </br>
+    `[Route("api/[controller]")]` </br>
+    `[ApiController]` </br>
+    `public class HelloController : ControllerBase` </br>
+    `{` </br>
+        </br>
+    `}` </br>
+`}` </br>
 </br>
