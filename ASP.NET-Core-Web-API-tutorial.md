@@ -43,7 +43,7 @@ The preceeding code does two things:
 ## Controllers
 * Controllers are an integral component of ASP.Net Core Web APIs and ASP.Net Core MVC applications, these methods represent the http endpoints that we will create during the development of our application. Open the controllers folder and examine the default controller class _ValuesController.cs_.
 * Examine the comments above each controller action and start the application again. Mess around with the application and get a intuitive feel for how each controller action behaves. ex) Try accessing https://localhost:{PORT}/api/values/5 and see what happens. Try to understand how each of the controller actions works from a users perspective who is trying to call this API.
-* Now create a new class in the Controllers directory called _HelloController.cs_. Enter the following code to get started: <pre>
+* Now create a new class in the Controllers directory called _HelloController.cs_. Enter the following code to get started: <code>
 
 `using Microsoft.AspNetCore.Mvc;`
 
@@ -56,4 +56,4 @@ The preceeding code does two things:
         
     `}`
 `}`
-</pre>
+</code>
