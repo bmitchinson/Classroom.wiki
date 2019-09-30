@@ -1,4 +1,5 @@
 - Back End Programming Language - C# + .Net Core
+- Front End Framework - React
 - Data  Persistence/ Database Provider - Mysql
 - Database Querying/ Database Access - Entity Framework Core
 - Server Side Package Management - NuGet (Integrates seamlessly with .NET)
