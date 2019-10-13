@@ -17,6 +17,8 @@
 
 ## Specifics on functionality
 
+- Students, Instructors, Admin
+
 - Users who utilize this service can be one of the following "categories" (roles). Each role must be "configurable". (What does a configurable role look like? Does that just mean roles and their assignments must be able to be managed by the administrator?)
   - Student User
     - Register for lessons, attend courses (what does that mean?), download material, take tests "of many kinds" (many kinds?), make submissions, view grades.
