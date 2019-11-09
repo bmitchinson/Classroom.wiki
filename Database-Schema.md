@@ -1,0 +1,1 @@
+ER diagram can be found here: https://dbdiagram.io/d/5dc70263edf08a25543db979
